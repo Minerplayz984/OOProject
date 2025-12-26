@@ -1,0 +1,4 @@
+3
+Cube 300
+cube 200
+circle 300
